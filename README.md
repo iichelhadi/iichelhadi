@@ -28,3 +28,9 @@ Biomedical scientist and data scientist with 7+ years of experience in single-ce
 ---
 
 📫 **Let’s connect:** [LinkedIn](https://linkedin.com/in/elhadi-i) • [Email](mailto:iichelhadi@gmail.com)
+
+## License
+
+Original material in this repository is licensed under the MIT + NO CLAUDE License (MITNC-1.0). See [LICENSE](LICENSE) for details.
+
+This license applies to original material for which the copyright holder has licensing rights; third-party materials remain subject to their respective licenses.
